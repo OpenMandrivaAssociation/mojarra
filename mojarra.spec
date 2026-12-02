@@ -5,7 +5,7 @@ Release:       1
 Summary:       JSF Reference Implementation
 Group:         Development/Java
 License:       CDDL or GPLv2 with exceptions
-URL:           https://javaserverfaces.java.net
+URL:           https://github.com/eclipse-ee4j/mojarra
 # Source tarball from https://github.com/javaee/mojarra/archive/refs/tags/2.2.13.tar.gz
 # (directory renamed/retarred as mojarra-2.2.13; strip prebuilt *.class/*.jar)
 # find mojarra-2.2.13/ -name '*.class' -delete
